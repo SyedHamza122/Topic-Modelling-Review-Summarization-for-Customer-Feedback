@@ -168,13 +168,6 @@ for idx, topic in topics:
 
 ///
 
-# Step 5: Display topics
-topics = lda_model.print_topics(num_words=10)
-for idx, topic in topics:
-    print(f"Topic {idx}: {topic}")
-
-///
-
 !pip install pyLDAvis
 
 ///
